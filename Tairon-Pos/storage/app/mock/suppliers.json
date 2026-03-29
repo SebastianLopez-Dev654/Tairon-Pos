@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "name": "Proveedor Centro",
+    "phone": "8888-2222",
+    "email": "ventas@proveedorcentro.example.test",
+    "status": "active"
+  }
+]

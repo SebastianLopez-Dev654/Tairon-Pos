@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Café molido 500g",
+    "sku": "CAF-500",
+    "barcode": "750100000001",
+    "price": 125.50,
+    "cost": 85.00,
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "name": "Azúcar refinada 1kg",
+    "sku": "AZU-1K",
+    "barcode": "750100000002",
+    "price": 42.00,
+    "cost": 28.00,
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "name": "Leche entera 1L",
+    "sku": "LEC-1L",
+    "barcode": "750100000003",
+    "price": 38.75,
+    "cost": 26.10,
+    "status": "active"
+  }
+]

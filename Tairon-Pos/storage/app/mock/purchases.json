@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "supplier_id": 1,
+    "subtotal": 4250.00,
+    "tax": 0,
+    "total": 4250.00,
+    "status": "received",
+    "created_at": "2026-03-25 08:00:00"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "module": "sales",
+    "action": "created",
+    "reference_id": 1,
+    "description": "Venta creada en modo mock",
+    "created_at": "2026-03-25 10:00:00"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "customer_id": 2,
+    "sale_id": 1,
+    "original_amount": 163.50,
+    "paid_amount": 50.00,
+    "balance": 113.50,
+    "status": "active",
+    "created_at": "2026-03-25 10:05:00"
+  }
+]

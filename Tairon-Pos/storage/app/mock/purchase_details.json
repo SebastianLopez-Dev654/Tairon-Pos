@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "purchase_id": 1,
+    "product_id": 1,
+    "quantity": 50,
+    "cost": 85.00,
+    "subtotal": 4250.00
+  }
+]

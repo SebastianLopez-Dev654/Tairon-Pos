@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Cliente Mostrador",
+    "phone": "0000-0000",
+    "email": "mostrador@example.test",
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "name": "Distribuidora Central",
+    "phone": "9999-1111",
+    "email": "compras@central.example.test",
+    "status": "active"
+  }
+]

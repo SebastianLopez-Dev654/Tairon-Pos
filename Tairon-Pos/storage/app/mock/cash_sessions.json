@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "opened_by": "admin",
+    "opening_amount": 500.00,
+    "closing_amount": null,
+    "status": "open",
+    "opened_at": "2026-03-25 07:30:00",
+    "closed_at": null
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Administrador General",
+    "username": "admin",
+    "password": "admin123",
+    "role": "Administrador",
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "name": "Caja Principal",
+    "username": "caja",
+    "password": "caja123",
+    "role": "Caja",
+    "status": "active"
+  }
+]

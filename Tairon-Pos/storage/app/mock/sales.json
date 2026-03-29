@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "customer_id": 1,
+    "subtotal": 163.50,
+    "tax": 0,
+    "discount": 0,
+    "total": 163.50,
+    "status": "completed",
+    "payment_type": "cash",
+    "created_at": "2026-03-25 10:00:00"
+  }
+]
